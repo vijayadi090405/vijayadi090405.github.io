@@ -1,0 +1,86 @@
+:root {
+  /* Fonts */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snap: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Dark Plum + Champagne (Default) */
+:root,
+[data-theme='dark'] {
+  --bg-void: #110E16;
+  --bg-plum: #1B1422;
+  --bg-elevated: #241B29;
+  --bg-mauve: #3B2D3D;
+
+  --champagne-bright: #F7EBCE;
+  --champagne: #E8D7B8;
+  --champagne-deep: #B89A70;
+  --rose-muted: #9A7D91;
+
+  --text-primary: #F4EBDD;
+  --text-secondary: #C8B9C8;
+  --text-muted: #8E7F91;
+
+  --surface-glass: rgba(36, 27, 41, 0.56);
+  --surface-glass-strong: rgba(29, 21, 35, 0.82);
+  --surface-hover: rgba(73, 55, 71, 0.42);
+
+  --border-subtle: rgba(232, 215, 184, 0.14);
+  --border-strong: rgba(232, 215, 184, 0.32);
+
+  --shadow-glass: 0 24px 64px -20px rgba(0, 0, 0, 0.68), inset 0 1px 0 rgba(244, 235, 221, 0.08);
+  --shadow-glow: 0 0 42px rgba(232, 215, 184, 0.16);
+  --spotlight-color: rgba(232, 215, 184, 0.075);
+  --orb-aura: rgba(154, 125, 145, 0.28);
+  --grid-line: rgba(232, 215, 184, 0.035);
+  --nav-bg: rgba(17, 14, 22, 0.72);
+  --badge-bg: rgba(232, 215, 184, 0.1);
+  --live-green: #7CE0B5;
+  --warn-amber: #F0C475;
+}
+
+/* Warm Ivory + Royal Plum (Light Theme) */
+[data-theme='light'] {
+  --bg-void: #F7F1E8;
+  --bg-plum: #EFE6DA;
+  --bg-elevated: #FFFBF4;
+  --bg-mauve: #E2D3DF;
+
+  --champagne-bright: #5B3E54;
+  --champagne: #472E42;
+  --champagne-deep: #8A6A47;
+  --rose-muted: #84627A;
+
+  --text-primary: #211622;
+  --text-secondary: #4D3D50;
+  --text-muted: #766678;
+
+  --surface-glass: rgba(255, 251, 244, 0.74);
+  --surface-glass-strong: rgba(255, 250, 242, 0.92);
+  --surface-hover: rgba(71, 46, 66, 0.08);
+
+  --border-subtle: rgba(71, 46, 66, 0.14);
+  --border-strong: rgba(71, 46, 66, 0.34);
+
+  --shadow-glass: 0 22px 54px -22px rgba(38, 22, 42, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  --shadow-glow: 0 0 38px rgba(138, 106, 71, 0.14);
+  --spotlight-color: rgba(138, 106, 71, 0.09);
+  --orb-aura: rgba(132, 98, 122, 0.2);
+  --grid-line: rgba(71, 46, 66, 0.045);
+  --nav-bg: rgba(247, 241, 232, 0.8);
+  --badge-bg: rgba(71, 46, 66, 0.08);
+  --live-green: #167956;
+  --warn-amber: #9E6814;
+}
